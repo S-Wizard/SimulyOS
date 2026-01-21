@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OS Misbehavior Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🖥 OS Misbehavior Detection Dashboard</h1>
+    
+    <div class="controls">
+        <button class="btn cpu" onclick="startAttack('cpu')">▶ Start CPU Attack</button>
+        <button class="btn memory" onclick="startAttack('memory')">▶ Start Memory Attack</button>
+        <button class="btn access" onclick="startAttack('access')">▶ Start Access Attack</button>
+        <button class="btn stop" onclick="stopAttacks()">⏹ Stop All Attacks</button>
+    </div>
+
+    <div class="charts">
+        <div class="card">
+            <h3>CPU Usage (%)</h3>
+            <canvas id="cpuChart"></canvas>
+        </div>
+        <div class="card">
+            <h3>Memory Usage (MB)</h3>
+            <canvas id="memoryChart"></canvas>
+        </div>
+    </div>
+
+    <div class="panels">
+        <div class="panel alert-panel">
+            <h3>🚨 Alerts</h3>
+            <ul id="alerts"></ul>
+        </div>
+
+        <div class="panel log-panel">
+            <h3>📜 Logs</h3>
+            <ul id="logs"></ul>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>
