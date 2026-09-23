@@ -122,48 +122,6 @@ The project follows a layered architecture:
 
 ---
 
-# Project Structure
-
-```text
-os-process-misbehavior-simulator/
-│
-├── backend/
-│   ├── app.py
-│   │
-│   ├── simulator/
-│   │   ├── attack_dispatcher.py
-│   │   ├── cpu_child.py
-│   │   ├── memory_child.py
-│   │   ├── unauthorized_child.py
-│   │   └── protected_file.txt
-│   │
-│   └── web/
-│       ├── attack_manager.py
-│       └── shared_state.py
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   │
-│   │   └── components/
-│   │       ├── Layout.jsx
-│   │       ├── Header.jsx
-│   │       ├── CpuAttackForm.jsx
-│   │       ├── MemoryAttackForm.jsx
-│   │       ├── AccessAttackForm.jsx
-│   │       ├── MetricsCharts.jsx
-│   │       ├── AlertsPanel.jsx
-│   │       ├── LogsPanel.jsx
-│   │       └── AttackTimelineModal.jsx
-│   │
-│   ├── package.json
-│   ├── tailwind.config.js
-│   ├── postcss.config.js
-│   └── ...
-│
-└── README.md
-```
-
 > Adjust the folder structure above if your local project places `app.py` or the simulator files directly under the project root.
 
 ---
